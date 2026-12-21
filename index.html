@@ -107,6 +107,9 @@
     text-transform:uppercase;margin:0 0 10px}
   .clients p{margin:0;color:var(--muted)}
   .clients-note{margin:18px 2px 0;color:var(--faint);font-size:.92rem}
+  .clients .card.current{grid-column:1/-1;border-color:rgba(217,119,87,.7);background:linear-gradient(135deg,rgba(217,119,87,.18),var(--surface))}
+  .badge{display:inline-block;background:var(--accent);color:#241611;font-weight:700;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+  .clients-sub{font-family:var(--serif);font-weight:500;font-size:1.25rem;margin:26px 0 14px}
   footer{margin-top:64px;padding:48px 0 38px;border-top:1px solid var(--border);
     background:
       radial-gradient(640px 320px at 50% 130%,rgba(217,119,87,.20),transparent 65%),
@@ -182,7 +185,7 @@
     <div class="projects">
       <article class="card">
         <h3>Ponto focal de integração</h3>
-        <p>Referência técnica de integração em projetos recentes (GM, Omoda e Joyson), ligando SAP,
+        <p>Referência técnica de integração em projetos concluídos (GM, Omoda e Joyson), ligando SAP,
         legados e ONESOURCE Global Trade.</p>
       </article>
       <article class="card">
@@ -206,39 +209,48 @@
   <section id="clientes">
     <h2>Portfólio de clientes</h2>
     <div class="clients">
+      <article class="card current">
+        <span class="badge">Cliente atual</span>
+        <h3>Eaton</h3>
+        <p class="period">Atual</p>
+        <p>Atuação atual como consultor de integração. Detalhes internos do cliente não são divulgados.</p>
+      </article>
+    </div>
+    <h3 class="clients-sub">Projetos concluídos</h3>
+    <div class="clients">
       <article class="card">
         <h3>GM</h3>
-        <p class="period">2026 · atual</p>
+        <p class="period">2026 · concluído</p>
         <p>Projeto GM Move to Cloud: integração entre ONESOURCE Global Trade, sistemas legados e SAP.</p>
       </article>
       <article class="card">
         <h3>Omoda</h3>
-        <p class="period">2026 · atual</p>
+        <p class="period">2026 · concluído</p>
         <p>Ponto focal de integração com SAP PI, ABAP/PL/SQL e SOA Manager.</p>
       </article>
       <article class="card">
         <h3>Joyson</h3>
-        <p class="period">2025 · atual</p>
+        <p class="period">2025 · concluído</p>
         <p>Ponto focal de integração para importação e exportação, com SAP PI e ABAP/PL/SQL.</p>
       </article>
       <article class="card">
         <h3>ABB Automação</h3>
-        <p class="period">2023 – 2024</p>
+        <p class="period">2023 – 2024 · concluído</p>
         <p>Integrações com SAP CPI e WebServices, ABAP/PL/SQL e colaboração com equipe internacional.</p>
       </article>
       <article class="card">
         <h3>Volkswagen</h3>
-        <p class="period">2015 – 2016</p>
+        <p class="period">2015 – 2016 · concluído</p>
         <p>Projeto MAIIS, em contexto corporativo de integração e comércio exterior.</p>
       </article>
       <article class="card">
         <h3>Embraer</h3>
-        <p class="period">Migração OSGT</p>
+        <p class="period">Migração OSGT · concluído</p>
         <p>Consultoria técnica em migração do ONESOURCE Global Trade, com Oracle PL/SQL, ABAP e testes.</p>
       </article>
       <article class="card">
         <h3>Tecumseh</h3>
-        <p class="period">Migração OSGT</p>
+        <p class="period">Migração OSGT · concluído</p>
         <p>Consultoria técnica na migração do ONESOURCE Global Trade em Oracle ERP R11 → R12, com PL/SQL e testes.</p>
       </article>
     </div>
@@ -286,7 +298,7 @@
           <li>Arquitetura e desenvolvimento de integrações e pipelines de dados entre ERPs globais (SAP e Oracle), ONESOURCE Global Trade e sistemas de mensageria fiscal.</li>
           <li>Análise de processos corporativos de comércio exterior e fiscal, traduzindo regras de negócio complexas em fluxos de integração claros, rastreáveis e eficientes.</li>
           <li>Trabalho com SAP PI/CPI/BTP, SOA Console, BPEL, WebServices (OAuth/SFTP), ABAP e PL/SQL no desenho e na sustentação das integrações.</li>
-          <li>Ponto focal de integração em projetos recentes com SAP e legados (GM, Omoda e Joyson).</li>
+          <li>Ponto focal de integração em projetos concluídos com SAP e legados (GM, Omoda e Joyson); atuação atual com a Eaton.</li>
           <li>Atuação complementar com desenvolvimento web e IA aplicada, apoiando automações e soluções internas ligadas à integração.</li>
         </ul>
       </li>
