@@ -97,6 +97,16 @@
   .projects h3 a{color:var(--text);text-decoration:none;border-bottom:1.5px solid var(--accent)}
   .projects h3 a:hover{color:var(--accent)}
   .projects p{margin:0;color:var(--muted)}
+  .clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .clients .card{margin:0;position:relative;overflow:hidden}
+  .clients .card::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;
+    background:linear-gradient(180deg,var(--accent),transparent)}
+  .clients .card:hover{transform:translateY(-3px)}
+  .clients h3{font-family:var(--serif);font-weight:500;margin:0 0 4px;font-size:1.35rem;color:var(--text)}
+  .clients .period{color:var(--accent);font-weight:700;font-size:.88rem;letter-spacing:.04em;
+    text-transform:uppercase;margin:0 0 10px}
+  .clients p{margin:0;color:var(--muted)}
+  .clients-note{margin:18px 2px 0;color:var(--faint);font-size:.92rem}
   footer{margin-top:64px;padding:48px 0 38px;border-top:1px solid var(--border);
     background:
       radial-gradient(640px 320px at 50% 130%,rgba(217,119,87,.20),transparent 65%),
@@ -143,6 +153,7 @@
   <div class="wrap">
     <a href="#sobre">Sobre</a>
     <a href="#resultados">Resultados</a>
+    <a href="#clientes">Clientes</a>
     <a href="#competencias">Competências</a>
     <a href="#experiencia">Experiência</a>
     <a href="#projetos">Projetos</a>
@@ -190,6 +201,48 @@
         mensageria fiscal, com rastreabilidade das regras de negócio.</p>
       </article>
     </div>
+  </section>
+
+  <section id="clientes">
+    <h2>Portfólio de clientes</h2>
+    <div class="clients">
+      <article class="card">
+        <h3>GM</h3>
+        <p class="period">2026 · atual</p>
+        <p>Projeto GM Move to Cloud: integração entre ONESOURCE Global Trade, sistemas legados e SAP.</p>
+      </article>
+      <article class="card">
+        <h3>Omoda</h3>
+        <p class="period">2026 · atual</p>
+        <p>Ponto focal de integração com SAP PI, ABAP/PL/SQL e SOA Manager.</p>
+      </article>
+      <article class="card">
+        <h3>Joyson</h3>
+        <p class="period">2025 · atual</p>
+        <p>Ponto focal de integração para importação e exportação, com SAP PI e ABAP/PL/SQL.</p>
+      </article>
+      <article class="card">
+        <h3>ABB Automação</h3>
+        <p class="period">2023 – 2024</p>
+        <p>Integrações com SAP CPI e WebServices, ABAP/PL/SQL e colaboração com equipe internacional.</p>
+      </article>
+      <article class="card">
+        <h3>Volkswagen</h3>
+        <p class="period">2015 – 2016</p>
+        <p>Projeto MAIIS, em contexto corporativo de integração e comércio exterior.</p>
+      </article>
+      <article class="card">
+        <h3>Embraer</h3>
+        <p class="period">Migração OSGT</p>
+        <p>Consultoria técnica em migração do ONESOURCE Global Trade, com Oracle PL/SQL, ABAP e testes.</p>
+      </article>
+      <article class="card">
+        <h3>Tecumseh</h3>
+        <p class="period">Migração OSGT</p>
+        <p>Consultoria técnica na migração do ONESOURCE Global Trade em Oracle ERP R11 → R12, com PL/SQL e testes.</p>
+      </article>
+    </div>
+    <p class="clients-note">Projetos realizados em atuação como consultor de integração. Detalhes internos dos clientes não são divulgados.</p>
   </section>
 
   <section id="competencias">
